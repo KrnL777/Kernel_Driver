@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="BasicIOCTL.vcxproj">
+    <Deploy />
+  </Project>
+  <Project Path="Usermode/Client.vcxproj" />
+</Solution>

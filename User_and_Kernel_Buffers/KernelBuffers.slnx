@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="KernelBuffers.vcxproj">
+    <Deploy />
+  </Project>
+  <Project Path="Usermode/Client.vcxproj" Id="2c9e4a17-8d35-4f6b-a1c0-93b7e25d6f48" />
+</Solution>
