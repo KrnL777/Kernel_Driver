@@ -12,16 +12,16 @@
 > - [Clean Load and Unload]()
 > - [Device Object and Symbolic Link]()
 > - [Basic IOCTL]()
-> - [User and Kernel Buffers]()
-> - [Process Enumeration]()
-> - [Get EPROCESS by PID]()
-> - [Read Process Memory]()
-> - [Write Process Memory]()
-> - [Remote Module Base]()
-> - [Change Memory Protection]()
-> - [Physical and Kernel Memory Primitives]()
-> - [Process Creation Callback]()
-> - [Image Load Callback]()
+> - User and Kernel Buffers
+> - Process Enumeration
+> - Get EPROCESS by PID
+> - Read Process Memory
+> - Write Process Memory
+> - Remote Module Base
+> - Change Memory Protection
+> - Physical and Kernel Memory Primitives
+> - Process Creation Callback
+> - Image Load Callback
 > - Object Callbacks
 > - Hide Process (DKOM)
 > - Hide Driver
